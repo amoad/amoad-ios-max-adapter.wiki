@@ -1,0 +1,75 @@
+# 概要
+
+- AMoAdMaxAdapterの導入ガイド
+
+# iOS
+
+### 対応バージョン
+
+- Xcode 14.0 以上
+- iOS 11.0 以上
+- AMoAd SDK 6.1.19 以上
+- AppLovin MAX SDK 11.11.0 以上
+
+### 確認SDKバージョン
+
+- AMoAd SDK 6.1.19
+- AppLovin MAX SDK 11.11.4
+
+### 導入の流れ
+
+1. AMoAd SDKを導入します</br>
+↓
+1. MAXメディエーション用SDKを追加します</br>
+↓
+1. MAXの配信設定を行います
+
+## 1. AMoAd SDKを導入する
+
+AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)をご確認ください。
+
+## 2. MAXメディエーション用アダプタを導入する
+
+CocoaPodsを使用して導入します。<br>
+※ CocoaPodsの使用が難しい場合はお問い合わせください。
+
+1. 次の行をプロジェクトのPodfileに追加します。<br/>
+    `pod 'AMoAdMaxAdapter'`
+2. `pod install`を実行します。
+
+## 3. MAXの配信設定を行う
+
+1. 左メニューのMAX Mediationより`Networks`を選択します
+1. 最下部の`Click here to add a Custom Network`をクリックします
+1. `Network Type`は`SDK`を選択、Custom Network Nameはユニークな名前を入力(AMoAd等)、`iOS Adapter Class Name`は`AMoAdMaxAdapter.ALAMoAdMediationAdapter`を入力、そしてSaveボタンをクリックし設定を完了します   
+    <img width="719" alt="MAXMediation-CreateCustomNetwork" src="https://github.com/amoad/amoad-ios-max-adapter/assets/104749603/cf412bcb-bfac-4ac7-95b5-5a0dcaf74f42">
+
+
+
+1. 続いて左メニューのMAX Mediationより`Ad Units`を選択します
+1. 新規にAd Unitを作成する場合は`Create Ad Unit`ボタンを、既存のAd Unitを編集する場合はAd Unit名をクリックします
+1. `Name`はユニークな名前を入力(amoad-mrec-ios等)、`Platform`は`iOS`を選択後下部にアプリのBundleIDを入力、`Ad Type`は`MREC`または`Rewarded`を選択、Default Waterfallの`Custom Networks`にて上記で作成したCustom Networkをクリックします
+1. `Status`をONにし、`Placement ID`は`sid`を入力、`Custom Parameters`は以下を参考にJSON文字列を入力、`CPM Price`及び`Country Targeting`はアプリに合わせて設定します
+    
+   <img width="1031" alt="MAXMediation-CustomNetworkSetting" src="https://github.com/amoad/amoad-ios-max-adapter/assets/104749603/63a871ad-b2c5-4657-9392-3cfe82ec6c78">
+
+    
+
+    - MREC Custom Parametersオプション
+        - **rotate_transition**: 広告ローテーション時のトランジション
+            - **none**: なし（デフォルト）
+            - **curl_up**: 巻き上げ
+            - **curl_down**: 巻き下げ
+            - **flip_from_left**: 左フリップ
+            - **flip_from_right**: 右フリップ
+        - **click_transition**: 広告クリック時のトランジション
+            - **none**: なし（デフォルト）
+            - **jump**: ジャンプ
+
+    - Rewarded Custom Parametersオプション
+        - **tag**:  同一SIDで複数の広告を表示するための任意の識別IDの文字列
+        - **isCancellable**:  広告再生中のキャンセルの許可設定
+            - **true**: 許可
+            - **false**: 不許可
+
+1. `Direct Sold Campaigns`、`Frequency Capping`、`Bid Floor`はアプリの合わせて設定しSaveボタンをクリックし設定を完了します
