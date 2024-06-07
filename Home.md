@@ -51,9 +51,6 @@ CocoaPodsを使用して導入します。<br>
 1. 新規にAd Unitを作成する場合は`Create Ad Unit`ボタンを、既存のAd Unitを編集する場合はAd Unit名をクリックします
 1. `Name`はユニークな名前を入力(amoad-mrec-ios等)、`Platform`は`iOS`を選択後下部にアプリのBundleIDを入力、`Ad Type`は`MREC`または`Rewarded`を選択、Default Waterfallの`Custom Networks`にて上記で作成したCustom Networkをクリックします
 1. `Status`をONにし、`Placement ID`は`sid`を入力、`Custom Parameters`は以下を参考にJSON文字列を入力、`CPM Price`及び`Country Targeting`はアプリに合わせて設定します
-    - 導入時のテストの際以下のsidをお使いください。
-      - Mrec: `62056d310111552c109a15499bdc14ecc115433b58ba1c470dd8d65d7e203aaf`
-      - Reward:　`62056d310111552c109a15499bdc14ec9dafa90eb12eb01a1813514d3d22262a`
    <img width="1031" alt="MAXMediation-CustomNetworkSetting" src="https://github.com/amoad/amoad-ios-max-adapter/assets/104749603/63a871ad-b2c5-4657-9392-3cfe82ec6c78">
 
     - MREC Custom Parametersオプション
@@ -74,3 +71,16 @@ CocoaPodsを使用して導入します。<br>
             - **false**: 不許可
 
 1. `Direct Sold Campaigns`、`Frequency Capping`、`Bid Floor`はアプリの合わせて設定しSaveボタンをクリックし設定を完了します
+
+# 導入後イメージ
+
+- Mrec
+  - sid: `62056d310111552c109a15499bdc14ecc115433b58ba1c470dd8d65d7e203aaf`
+
+![スクリーンショット 2024-06-07 14 12 29](https://github.com/amoad/amoad-ios-max-adapter/assets/104749603/385f55fc-2847-489e-b4ce-7036f0301b81)
+
+- Rewarded
+  - sid: `62056d310111552c109a15499bdc14ec9dafa90eb12eb01a1813514d3d22262a` 
+
+https://github.com/amoad/amoad-ios-max-adapter/assets/104749603/255e544c-8432-45dd-9cb5-093a62613a68
+
