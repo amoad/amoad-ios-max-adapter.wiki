@@ -72,7 +72,7 @@ CocoaPodsを使用して導入します。<br>
 
 1. `Direct Sold Campaigns`、`Frequency Capping`、`Bid Floor`はアプリの合わせて設定しSaveボタンをクリックし設定を完了します
 
-# 導入後イメージ
+# サンプル
 
 - 導入検証する際、記載のsidをお使いください。
 
