@@ -6,7 +6,7 @@
 
 - Xcode 14.0 以上
 - iOS 11.0 以上
-- AMoAd SDK 6.1.19 以上
+- AMoAd SDK 6.1.22 以上
 - AppLovin MAX SDK 11.11.0 以上
 
 ### 確認SDKバージョン
