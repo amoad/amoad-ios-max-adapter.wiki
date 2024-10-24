@@ -64,7 +64,7 @@ CocoaPodsを使用して導入します。<br>
 
     - Rewarded Custom Parametersオプション
         - **tag**:  同一SIDで複数の広告を表示するための任意の識別IDの文字列
-        - **isCancellable**:  広告再生中のキャンセルの許可設定
+        - **is_cancellable**:  広告再生中のキャンセルの許可設定
             - **true**: 許可
             - **false**: 不許可
 
