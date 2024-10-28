@@ -9,6 +9,8 @@
 - AMoAd SDK 6.1.22 以上
 - AppLovin MAX SDK 11.11.0 以上
 
+**※ AppLovin MAX SDK 13以上を使用する場合AMoAdMaxAdapter1.1.0以上を使用する必要がございます。**
+
 ### 確認SDKバージョン
 
 - AMoAd SDK 6.1.22
