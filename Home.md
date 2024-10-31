@@ -24,6 +24,9 @@
 ↓
 1. `Link Binary With Libraries`にAMoAd.xcframework,AMoAdMaxAdapter.xcframeworkを追加してください。
 
+<img width="1037" alt="スクリーンショット 2024-10-29 18 37 03" src="https://github.com/user-attachments/assets/44651272-1efd-4558-89c9-b2d508fa5e51">
+
+
 ## 1. AMoAd SDKを導入する
 
 AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amoad-ios-sdk/wiki/SDK-%E5%B0%8E%E5%85%A5%E3%82%AC%E3%82%A4%E3%83%89)をご確認ください。
