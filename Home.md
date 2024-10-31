@@ -22,7 +22,7 @@
 ↓
 1. MAXメディエーション用SDKを追加します</br>
 ↓
-1. MAXの配信設定を行います
+1. `Link Binary With Libraries`にAMoAd.xcframework,AMoAdMaxAdapter.xcframeworkを追加してください。
 
 ## 1. AMoAd SDKを導入する
 
@@ -36,7 +36,7 @@ CocoaPodsを使用して導入します。<br>
 1. 次の行をプロジェクトのPodfileに追加します。<br/>
     `pod 'AMoAdMaxAdapter'`
 2. `pod install`を実行します。
-
+3. Link
 ## 3. MAXの配信設定を行う
 
 1. 左メニューのMAX Mediationより`Networks`を選択します
