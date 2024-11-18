@@ -40,6 +40,8 @@ CocoaPodsを使用して導入します。<br>
     `pod 'AMoAdMaxAdapter'`
 2. `pod install`を実行します。
 3. Link
+   [Build Phase] → [Link Binary With Libraries]からAMoAd.xcframework,AMoAdMaxAdapter.xcframeworkを追加してください。
+
 ## 3. MAXの配信設定を行う
 
 1. 左メニューのMAX Mediationより`Networks`を選択します
