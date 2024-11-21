@@ -72,7 +72,7 @@ CocoaPodsを使用して導入します。<br>
     - Rewarded Custom Parametersオプション
         - **tag**:  同一SIDで複数の広告を表示するための任意の識別IDの文字列
         - **is_cancellable**:  広告再生中のキャンセルの許可設定
-            - **true**: 許可
+            - **true**: 許可 (**※デフォルト値**)
             - **false**: 不許可
 
 1. `Direct Sold Campaigns`、`Frequency Capping`、`Bid Floor`はアプリの合わせて設定しSaveボタンをクリックし設定を完了します
