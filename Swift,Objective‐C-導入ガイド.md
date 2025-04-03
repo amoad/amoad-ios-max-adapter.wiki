@@ -74,6 +74,9 @@ CocoaPodsを使用して導入します。<br>
         - **is_cancellable**:  広告再生中のキャンセルの許可設定
             - **true**: 許可 (**※デフォルト値**)
             - **false**: 不許可
+        - **reward_type**: リワード付与タイミング
+            - **completed**  動画再生完了後
+            - **completed_and_close** 動画再生完了している かつ 広告を閉じられたタイミング 
 
 1. `Direct Sold Campaigns`、`Frequency Capping`、`Bid Floor`はアプリの合わせて設定しSaveボタンをクリックし設定を完了します
 
