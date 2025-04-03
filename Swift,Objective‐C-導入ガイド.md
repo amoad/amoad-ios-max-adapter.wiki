@@ -75,7 +75,7 @@ CocoaPodsを使用して導入します。<br>
             - **true**: 許可 (**※デフォルト値**)
             - **false**: 不許可
         - **reward_type**: リワード付与タイミング(v1.1.4以上)
-            - **completed**  動画再生完了後
+            - **completed**  動画再生完了後 (**※デフォルト値**)
             - **completed_and_close** 動画再生完了している かつ 広告を閉じられたタイミング 
 
 1. `Direct Sold Campaigns`、`Frequency Capping`、`Bid Floor`はアプリの合わせて設定しSaveボタンをクリックし設定を完了します
