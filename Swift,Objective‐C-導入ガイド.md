@@ -22,7 +22,9 @@
 ↓
 1. MAXメディエーション用SDKを追加します</br>
 ↓
-1. `Link Binary With Libraries`にAMoAd.xcframework,AMoAdMaxAdapter.xcframeworkを追加してください。
+1. `Link Binary With Libraries`にAMoAd.xcframework,AMoAdMaxAdapter.xcframeworkを追加してください。（CocoaPods の場合）
+
+Swift Package Manager を使用する場合は、「2. MAXメディエーション用アダプタを導入する」の手順だけで AMoAd SDK も導入されます。
 
 <img width="1037" alt="スクリーンショット 2024-10-29 18 37 03" src="https://github.com/user-attachments/assets/44651272-1efd-4558-89c9-b2d508fa5e51">
 
@@ -33,8 +35,25 @@ AMoAd SDKの導入方法は、[SDK 導入ガイド](https://github.com/amoad/amo
 
 ## 2. MAXメディエーション用アダプタを導入する
 
-CocoaPodsを使用して導入します。<br>
-※ CocoaPodsの使用が難しい場合はお問い合わせください。
+Swift Package Manager または CocoaPods を使用して導入します。<br>
+**※ Swift Package Manager と CocoaPods を同一アプリで併用しないでください。** AMoAd SDK や AppLovin MAX SDK も含めて、どちらか一方に揃えてください。
+
+### Swift Package Manager を使用する場合
+
+Swift Package Manager は AMoAdMaxAdapter 1.1.4 以上で対応しています。<br>
+AMoAd SDK と AppLovin MAX SDK（13 系）は依存として自動的に導入されるため、「1. AMoAd SDKを導入する」の手順と下記の `Link Binary With Libraries` の設定は不要です。
+
+1. Xcode のメニューから **File > Add Package Dependencies...** を選択します。
+2. 検索欄に以下の URL を入力します。
+    ```
+    https://github.com/amoad/amoad-ios-max-adapter
+    ```
+3. Dependency Rule は「Up to Next Major Version」を選択し、`1.1.4` 以上を指定します。
+4. プロダクト **AMoAdMaxAdapter** をアプリのターゲットに追加します。
+
+アダプタはリンク時に自動で組み込まれるため、`-ObjC` などのリンカフラグの設定は不要です。
+
+### CocoaPods を使用する場合
 
 1. 次の行をプロジェクトのPodfileに追加します。<br/>
     `pod 'AMoAdMaxAdapter'`
